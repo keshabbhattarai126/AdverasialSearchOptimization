@@ -1,0 +1,14 @@
+name: adversarial
+
+channels:
+  - conda-forge
+
+dependencies:
+  - python=3.13
+  - pip
+  - numpy
+  - matplotlib
+  - ipympl
+  - ipykernel
+  - jupyterlab
+  - nbclient
